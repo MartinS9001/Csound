@@ -8,6 +8,8 @@ hslider bounds(50, 148, 150, 50) channel("meatBalance") range(0, 1, 0, 1, 0.01) 
 
 
 label bounds(88, 28, 80, 16) channel("label10003") text("M E A T Y")
+
+label bounds(42, 284, 186, 14) channel("label10004") text("created by Glitch Hackers")
 </Cabbage>
 <CsoundSynthesizer>
 <CsOptions>
