@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CABBAGE_PRESETS>
+  <PRESET0 PresetName="Default" pitch="0" reverb="4.000000059604645e-1"
+           lfo1="1.000000014901161e-1" lfo1int="5" lowpass="1.6e4" res="1.000000014901161e-1"
+           lfo2="1.000000014901161e-1" lfo2int="6.91e2" drive="2" mix="5e-1"
+           lfo1b="0" lfo2b="0" preset="0"/>
+  <PRESET1 PresetName="Crying Cats" pitch="0" reverb="4.300000071525574e-1"
+           lfo1="1.244999980926514e1" lfo1int="5" lowpass="4.52e2" res="7.400000095367432e-1"
+           lfo2="3.18999981880188" lfo2int="1e3" drive="4" mix="1" lfo1b="0"
+           lfo2b="1" preset="0"/>
+  <PRESET2 PresetName="Beezzz" pitch="0" reverb="7.300000190734863e-1" lfo1="5.079999923706055"
+           lfo1int="4e1" lowpass="7.974e3" res="2.299999892711639e-1" lfo2="3.18999981880188"
+           lfo2int="3.63e2" drive="2.369999885559082" mix="5.299999713897705e-1"
+           lfo1b="1" lfo2b="0" preset="0"/>
+  <PRESET3 PresetName="Heavens" pitch="1.2e1" reverb="7.799999713897705e-1"
+           lfo1="5.079999923706055" lfo1int="4e1" lowpass="1.322e4" res="2.299999892711639e-1"
+           lfo2="3.18999981880188" lfo2int="3.63e2" drive="2.629999876022339"
+           mix="5e-1" lfo1b="0" lfo2b="0" preset="0"/>
+  <PRESET4 PresetName="Circuss" pitch="1.2e1" reverb="3.00000011920929e-1"
+           lfo1="8.999999761581421e-1" lfo1int="4e1" lowpass="1.465e3" res="2.299999892711639e-1"
+           lfo2="2.479999923706055e1" lfo2int="5.78e2" drive="2.150000095367432"
+           mix="1" lfo1b="1" lfo2b="1" preset="0"/>
+  <PRESET5 PresetName="Invaders" pitch="3.12e2" reverb="4.300000071525574e-1"
+           lfo1="8.999999761581421e-1" lfo1int="1e2" lowpass="3.93e3" res="5.199999809265137e-1"
+           lfo2="1.304999923706055e1" lfo2int="5.78e2" drive="2.490000009536743"
+           mix="6.100000143051147e-1" lfo1b="0" lfo2b="1" preset="0"/>
+  <PRESET6 PresetName="DizzyDaisy" pitch="3.12e2" reverb="4.300000071525574e-1"
+           lfo1="8.999999761581421e-1" lfo1int="1e2" lowpass="3.93e3" res="5.199999809265137e-1"
+           lfo2="1.799999952316284" lfo2int="8.7e2" drive="2.490000009536743"
+           mix="6.499999761581421e-1" lfo1b="1" lfo2b="1" preset="0"/>
+  <PRESET7 PresetName="Belz" pitch="4.04e2" reverb="5.900000333786011e-1"
+           lfo1="8.999999761581421e-1" lfo1int="1e2" lowpass="2.097e3" res="5.199999809265137e-1"
+           lfo2="2.190000057220459" lfo2int="5.78e2" drive="3.240000009536743"
+           mix="5e-1" lfo1b="0" lfo2b="1" preset="0"/>
+  <PRESET8 PresetName="Screamz" pitch="5e2" reverb="7.400000095367432e-1"
+           lfo1="8.999999761581421e-1" lfo1int="5" lowpass="9.492e3" res="2.000000029802322e-1"
+           lfo2="5.380000114440918" lfo2int="6.91e2" drive="2" mix="5.999999642372131e-1"
+           lfo1b="1" lfo2b="1" preset="0"/>
+  <PRESET9 PresetName="Back To The Chopper" pitch="0" reverb="3.00000011920929e-1"
+           lfo1="1.000000014901161e-1" lfo1int="5" lowpass="8.32e2" res="6.99999988079071e-1"
+           lfo2="2.5e1" lfo2int="1e3" drive="2" mix="1" lfo1b="0" lfo2b="1"
+           preset="0"/>
+  <PRESET10 PresetName="Mermaids" pitch="6e1" reverb="9.49999988079071e-1"
+            lfo1="3.100000023841858e-1" lfo1int="2e1" lowpass="1.021e3" res="3.400000035762787e-1"
+            lfo2="1.000000014901161e-1" lfo2int="8.5e2" drive="2.869999885559082"
+            mix="1" lfo1b="1" lfo2b="1" preset="0"/>
+</CABBAGE_PRESETS>
